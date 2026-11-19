@@ -1,0 +1,6 @@
+{
+  "name": "CAMPUS CANTEEN – Smart Canteen Management System",
+  "description": "Unified college campus canteen platform with student food ordering, UPI payments, live order token tracking, kitchen display system (KDS), ingredient inventory, and executive sales analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
